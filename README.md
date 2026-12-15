@@ -1,4 +1,4 @@
-# Hi, I'm Kiruthika 
+# Hi, I'm Kiruthika.C
 
 ### Aspiring Software Engineer | B.Tech AI & Data Science
 
