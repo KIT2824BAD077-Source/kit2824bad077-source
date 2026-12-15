@@ -1,4 +1,4 @@
-# Hi, I'm Kiruthika Chandrasekaran
+# Hi, I'm Kiruthika C
 
 ### Aspiring Software Engineer | B.Tech AI & Data Science
 
