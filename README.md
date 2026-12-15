@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Kiruthika C
 
-<!--
-**KIT2824BAD077-Source/kit2824bad077-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Engineer | B.Tech AI & Data Science
 
-Here are some ideas to get you started:
+I'm a third-year B.Tech student at **KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore**, passionate about software development and building practical, user-focused applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas into functional solutions through programming, full-stack development and continuous learning.
+
+- **Development:** Building full-stack web applications.
+- **Programming:** Java, Python, C and JavaScript.
+- **Technologies:** React, Node.js, Express.js and MongoDB.
+- **Problem Solving:** Strengthening Data Structures and Algorithms.
+- **Career Goal:** Aspiring to contribute to innovative software engineering teams.
+
+**Open to software development internships and opportunities.**
