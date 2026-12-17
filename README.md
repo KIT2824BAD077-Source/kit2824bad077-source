@@ -21,9 +21,7 @@ Currently focused on building meaningful projects, expanding my technical expert
 
 ### 💻 LeetCode & CodeChef
 
-<p align="center">
-  <img src="assets/leetcode.png" width="200" alt="LeetCode 50 Days Badge"/>
-</p>
+
 
 <p align="center">
   <img src="assets/WhatsApp%20Image%202026-12-17%20at%202.28.31%20PM.jpeg" width="200" alt="CodeChef Silver Badge"/>
@@ -36,7 +34,7 @@ Currently focused on building meaningful projects, expanding my technical expert
 <p align="center">
   <b>LeetCode – 50 Days Badge</b>
   <br/>
-  <b>CodeChef – Silver Badge | 500+ Problems | Additional Achievement</b>
+  <b>CodeChef – Silver Badge | 500+ Problems </b>
 </p>
 
 
