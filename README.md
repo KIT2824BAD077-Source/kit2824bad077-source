@@ -19,4 +19,18 @@ Currently focused on building meaningful projects, expanding my technical expert
 
 ## 🏆 Coding Achievements
 
-\<table>   \<tr>     \<td align="center">       \<h3>LeetCode\</h3>       \<img src="assets/leetcode.png" width="180" alt="LeetCode 50 Days Badge"/>       \<p>\<b>50 Days Badge – 2026\</b>\</p>     \</td>     \<td align="center">       \<h3>CodeChef\</h3>       \<img src="assets/WhatsApp%20Image%202026-12-17%20at%202.28.31%20PM.jpeg" width="180" alt="CodeChef Silver Badge"/>       \<p>\<b>Contest Contender Silver\</b>\</p>       \<img src="assets/WhatsApp%20Image%202026-12-17%20at%202.29.02%20PM.jpeg" width="180" alt="CodeChef 500 Problems"/>       \<p>\<b>500+ Problems Solved\</b>\</p>     \</td>   \</tr> \</table>
+<p align="center">
+  <img src="assets/leetcode.png" width="250" alt="LeetCode 50 Days Badge"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/WhatsApp%20Image%202026-12-17%20at%202.28.31%20PM.jpeg" width="250" alt="CodeChef Silver Badge"/>
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/WhatsApp%20Image%202026-12-17%20at%202.29.02%20PM.jpeg" width="250" alt="CodeChef 500 Problems Badge"/>
+</p>
+
+<p align="center">
+  <b>LeetCode – 50 Days Badge</b>
+  &nbsp; | &nbsp;
+  <b>CodeChef – Silver Badge</b>
+  &nbsp; | &nbsp;
+  <b>CodeChef – 500 Problems</b>
+</p>
