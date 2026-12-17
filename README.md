@@ -17,25 +17,28 @@ Currently focused on building meaningful projects, expanding my technical expert
 **Open to internships, technical collaborations and opportunities to contribute to innovative projects.**
 ---
 
+
 ## 🏆 Coding Achievements
 
-### 💻 LeetCode & CodeChef
-
-
+### 💻 CodeChef Badges
 
 <p align="center">
   <img src="assets/WhatsApp%20Image%202026-12-17%20at%202.28.31%20PM.jpeg" width="200" alt="CodeChef Silver Badge"/>
-  &nbsp;&nbsp;
-  <img src="assets/WhatsApp%20Image%202026-12-17%20at%202.29.02%20PM.jpeg" width="200" alt="CodeChef 500 Problems Badge"/>
-  &nbsp;&nbsp;
-  <img src="assets/WhatsApp%20Image%202026-12-17%20at%203.27.58%20PM.jpeg" width="200" alt="CodeChef Achievement Badge"/>
+  <br/>
+  <b>CodeChef – Silver Badge</b>
 </p>
 
 <p align="center">
-  <b>LeetCode – 50 Days Badge</b>
+  <img src="assets/WhatsApp%20Image%202026-12-17%20at%202.29.02%20PM.jpeg" width="200" alt="CodeChef 500 Problems Badge"/>
   <br/>
-  <b>CodeChef – Silver Badge | 500+ Problems </b>
+  <b>CodeChef – 500+ Problems Solved</b>
 </p>
 
+### 💻 LeetCode Badge
 
-  
+<p align="center">
+  <img src="assets/leetcode.png" width="200" alt="LeetCode 50 Days Badge"/>
+  <br/>
+  <b>LeetCode – 50 Days Badge</b>
+</p>
+
