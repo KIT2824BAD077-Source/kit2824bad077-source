@@ -15,26 +15,23 @@ I enjoy transforming ideas into functional applications and continuously improvi
 Currently focused on developing real-world projects, strengthening my technical foundation, and gaining hands-on experience in software development.
 
 Open to internship opportunities, technical collaborations, and contributing to innovative projects.
-
-<br/>
 <br/>
 
 ## 🏆 Coding Achievements
-
 <p align="center">
-  <img src="assets/WhatsApp%20Image%202026-12-17%20at%202.28.31%20PM.jpeg" width="200" alt="CodeChef Silver Badge"/>
-  &nbsp;&nbsp;
-  <img src="assets/WhatsApp%20Image%202026-12-17%20at%202.29.02%20PM.jpeg" width="200" alt="CodeChef 500 Problems Badge"/>
-  &nbsp;&nbsp;
-  <img src="assets/WhatsApp%20Image%202026-12-17%20at%203.27.58%20PM.jpeg" width="200" alt="CodeChef Achievement"/>
+  <img src="assets/WhatsApp%20Image%202026-12-17%20at%202.28.31%20PM.jpeg" width="180" alt="CodeChef Silver Badge"/>
+  <img src="assets/WhatsApp%20Image%202026-12-17%20at%202.29.02%20PM.jpeg" width="180" alt="CodeChef 500 Problems Badge"/>
+  <img src="assets/WhatsApp%20Image%202026-12-17%20at%203.27.58%20PM.jpeg" width="180" alt="CodeChef Achievement"/>
 </p>
 
-<p align="center">
-  <b> Silver Badge</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>500+ Problems Solved</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>50+ Days problems solved</b>
+<table align="center">
+  <tr>
+    <td align="center"><b>Silver Badge</b></td>
+    <td align="center"><b>500+ Problems Solved</b></td>
+    <td align="center"><b>50+ Days problem solved</b></td>
+  </tr>
+</table>
+  
 </p>
 
 
