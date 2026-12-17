@@ -16,9 +16,8 @@ Currently focused on developing real-world projects, strengthening my technical 
 
 Open to internship opportunities, technical collaborations, and contributing to innovative projects.
 
-
-
-
+<br/>
+<br/>
 
 ## 🏆 Coding Achievements
 
