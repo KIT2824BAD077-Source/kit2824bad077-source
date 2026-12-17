@@ -31,11 +31,11 @@ Currently focused on building meaningful projects, expanding my technical expert
 </p>
 
 <p align="center">
-  <b>CodeChef Silver Badge</b>
+  <b> Silver Badge</b>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <b>500+ Problems Solved</b>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>CodeChef Achievement</b>
+  <b>50+ Days problems solved</b>
 </p>
 
 
