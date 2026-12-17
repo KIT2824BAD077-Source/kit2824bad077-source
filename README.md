@@ -14,8 +14,7 @@ I focus on developing practical software solutions through programming and full-
 
 Currently focused on building meaningful projects, expanding my technical expertise and strengthening my problem-solving abilities.
 
-**Open to internships, technical collaborations and opportunities to contribute to innovative projects.**
----
+<sub>Open to internships, technical collaborations and opportunities to contribute to innovative projects.</sub>
 
 
 
