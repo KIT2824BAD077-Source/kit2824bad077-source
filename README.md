@@ -19,6 +19,7 @@ Currently focused on building meaningful projects, expanding my technical expert
 
 
 
+
 ## 🏆 Coding Achievements
 
 <p align="center">
@@ -37,7 +38,4 @@ Currently focused on building meaningful projects, expanding my technical expert
   <b>CodeChef Achievement</b>
 </p>
 
-### 🚀 Coding Practice
-- Solved 500+ problems on CodeChef.
-- Practicing problem-solving on LeetCode.
-- Improving programming and logical thinking skills.
+
