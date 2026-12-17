@@ -15,3 +15,23 @@ I focus on developing practical software solutions through programming and full-
 Currently focused on building meaningful projects, expanding my technical expertise and strengthening my problem-solving abilities.
 
 **Open to internships, technical collaborations and opportunities to contribute to innovative projects.**
+---
+
+## 🏆 Coding Achievements
+
+### 🟡 LeetCode
+<p align="center">
+  <img src="assets/leetcode.png" width="180" alt="LeetCode 50 Days Badge">
+</p>
+
+**Achievement:** Earned the 50 Days Badge.
+
+### 🍴 CodeChef
+<p align="center">
+  <img src="assets/WhatsApp%20Image%202026-12-17%20at%202.28.31%20PM.jpeg" width="180" alt="CodeChef Contest Contender Silver Badge">
+  <img src="assets/WhatsApp%20Image%202026-12-17%20at%202.29.02%20PM.jpeg" width="180" alt="CodeChef 500 Problems Achievement">
+</p>
+
+**Achievements:**
+- Earned Contest Contender Silver Badge.
+- Solved 500+ problems on CodeChef.
