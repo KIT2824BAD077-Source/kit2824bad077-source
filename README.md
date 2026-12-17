@@ -1,20 +1,21 @@
 # Hi, I'm Kiruthika.C
 
-### Aspiring Software Engineer | B.Tech AI & Data Science
+### Aspiring Software Engineer | B.Tech Artificial Intelligence & Data Science
 
-I am a third-year B.Tech student at **KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore**, passionate about software engineering and developing practical applications.
+I am a third-year B.Tech student at **KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore**, with a strong interest in software engineering, full-stack development, and building practical technology solutions.
 
-I focus on developing practical software solutions through programming and full-stack development.
+I enjoy transforming ideas into functional applications and continuously improving my technical and problem-solving skills.
 
-- **Development:** Building full-stack web applications.
-- **Programming:** Java, Python, C and JavaScript.
-- **Technologies:** React, Node.js, Express.js and MongoDB.
-- **Problem Solving:** Practicing Data Structures and Algorithms.
-- **Interests:** Software Engineering and Application Development.
+- **Development:** Designing and developing full-stack web applications.
+- **Programming Languages:** Python, Java, C and JavaScript.
+- **Technologies:** React.js, Node.js, Express.js and MongoDB.
+- **Problem Solving:** Practicing Data Structures and Algorithms through coding platforms.
+- **Areas of Interest:** Software Engineering, Web Development and Artificial Intelligence.
 
-Currently focused on building meaningful projects, expanding my technical expertise and strengthening my problem-solving abilities.
+Currently focused on developing real-world projects, strengthening my technical foundation, and gaining hands-on experience in software development.
 
-<sub>Open to internships, technical collaborations and opportunities to contribute to innovative projects.</sub>
+Open to internship opportunities, technical collaborations, and contributing to innovative projects.
+
 
 
 
